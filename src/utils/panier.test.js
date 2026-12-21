@@ -8,6 +8,6 @@ describe('calculerTotal', () => {
 
   it('additionne les prix multipliés par les quantités', () => {
     const panier = [{ prix: 100, quantite: 2 }, { prix: 50, quantite: 1 }]
-    expect(calculerTotal(panier)).toBe(300)
+    expect(calculerTotal(panier)).toBe(250)
   })
 })
